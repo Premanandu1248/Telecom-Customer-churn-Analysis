@@ -120,7 +120,7 @@ Add your Power BI dashboard screenshot below.
 
 ## Project Files
 
-- Power BI dashboard file (.pbix)
+- Power BI dashboard file (https://youtu.be/oRUzlesi1fo)
 - Dashboard screenshot (.png)
 
 ## Conclusion
