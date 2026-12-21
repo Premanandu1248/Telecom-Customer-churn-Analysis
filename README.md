@@ -94,14 +94,6 @@ DIVIDE(
     0
 ) * 100
 
-## Project Workflow
-1. Imported the telecom customer dataset into Power BI.
-2. Cleaned and transformed the data using Power Query.
-3. Created DAX measures for customer KPIs.
-4. Analysed customer demographics and service information.
-5. Designed an interactive one-page dashboard.
-6. Identified customer churn patterns.
-
 ## Dashboard Preview
 "Telecom Churn Dashboard = (https://drive.google.com/file/d/1WMq0YHmbwI8d0Ww73qkT7WCpSXGDk1FJ/view?usp=drive_link)
 
