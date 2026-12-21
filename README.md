@@ -105,4 +105,5 @@ DIVIDE(
 This project demonstrates practical knowledge of Power BI, DAX, data transformation, customer analytics and business intelligence reporting.
 
 Project Dasbboard Image;
+![image alt](https://github.com/Premanandu1248/Telecom-Customer-churn-Analysis/blob/e00c278d1f4b53423da5e5f02d7e7bb77e251d2b/Telecome%20churn%20dashboard.png)
 
