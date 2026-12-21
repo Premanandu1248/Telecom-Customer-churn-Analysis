@@ -100,8 +100,9 @@ DIVIDE(
 ## Project Files
 
 - Power BI dashboard file (https://youtu.be/oRUzlesi1fo)
-- Dashboard screenshot (.png)
-
 ## Conclusion
 
 This project demonstrates practical knowledge of Power BI, DAX, data transformation, customer analytics and business intelligence reporting.
+
+Project Dasbboard Image;
+
