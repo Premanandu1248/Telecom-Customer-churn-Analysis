@@ -105,10 +105,7 @@ DIVIDE(
 6. Identified customer churn patterns.
 
 ## Dashboard Preview
-
-Add your Power BI dashboard screenshot below.
-
-"Telecom Churn Dashboard" (images/Telecom-Churn-Dashboard.png)
+"Telecom Churn Dashboard = (https://drive.google.com/file/d/1WMq0YHmbwI8d0Ww73qkT7WCpSXGDk1FJ/view?usp=drive_link)
 
 ## Key Learnings
 
