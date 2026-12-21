@@ -4,7 +4,6 @@ An interactive Power BI dashboard analyzing telecom customer churn, customer dem
 ## Project Overview
 
 This project focuses on analysing customer churn in the telecommunications industry using Microsoft Power BI.
-
 The objective is to understand customer behaviour, identify factors associated with customer churn and provide meaningful insights that can help businesses improve customer retention.
 
 ## Tools & Technologies
@@ -96,7 +95,6 @@ DIVIDE(
 ) * 100
 
 ## Project Workflow
-
 1. Imported the telecom customer dataset into Power BI.
 2. Cleaned and transformed the data using Power Query.
 3. Created DAX measures for customer KPIs.
@@ -106,14 +104,6 @@ DIVIDE(
 
 ## Dashboard Preview
 "Telecom Churn Dashboard = (https://drive.google.com/file/d/1WMq0YHmbwI8d0Ww73qkT7WCpSXGDk1FJ/view?usp=drive_link)
-
-## Key Learnings
-
-- Improved Power BI dashboard development skills.
-- Practised DAX calculations and measures.
-- Learned data transformation using Power Query.
-- Developed customer churn analysis skills.
-- Improved understanding of customer retention metrics.
 
 ## Project Files
 
